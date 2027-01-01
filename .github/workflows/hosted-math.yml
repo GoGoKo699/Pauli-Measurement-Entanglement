@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'a90f9a668a562c721dd1618dc6f2cdf67b3e082d'
+      CAPTURE_REVISION: 'd9fe8d64d7b634ee0756f698f4fdf39beda324dd'
       PROOF_PAGE: 'science/boundary.md'
     steps:
       - name: Check out validation helper source
